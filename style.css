@@ -80,7 +80,6 @@ p {
   max-width: var(--max-width);
   text-wrap: pretty;
   margin-bottom: var(--spacing-base);
-  position: absolute;
 }
 
 a {
@@ -131,25 +130,21 @@ figure img {
 
 .menu_button {
   /* style buttons */
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  background-color: var(--color-link);
-  color: var(--color-background);
-  text-decoration: none;
-  border-radius: 4px;
-  transition: background-color 0.3s ease;
+  width: 400 px;
+  max-width: 100%;
+  position: relative;
 }
 
-.to_top_button {
-  /* style buttons */
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  background-color: var(--color-link);
-  color: var(--color-background);
-  text-decoration: none;
+.button_input {
+/* puts text inside button */
+  background-color: var(--color-background);
+  border: 1px solid var(--color-foreground);
   border-radius: 4px;
-  transition: background-color 0.3s ease;
+  padding: 1rem 2rem;
+  width: 100%;
 }
+
+
 
 
 .contact-info {
