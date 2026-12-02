@@ -151,11 +151,7 @@ figure img {
   padding: 10px 20px;
   margin-inline: auto;
   text-align: center;
-}
-
-.button_input2 {
-  display: inline-block;
-  gap: 10px;
+  position: relative;
 }
 
 .button_input2 a {
@@ -167,6 +163,10 @@ figure img {
   border-radius: 50px;
   padding: 10px 20px;
   text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
 .contact-info {
