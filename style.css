@@ -147,11 +147,11 @@ figure img {
 }
 
 .button_input a {
-  background-color: var(--color-link);
+  background-color: var(--color-background);
 }
 
 .button_input2 a {
-  background-color: var(--color-foreground);
+  background-color: var(--color-link);
 }
 
 .button_input a:hover,
