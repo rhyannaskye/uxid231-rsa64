@@ -136,13 +136,20 @@ figure img {
 }
 
 .button_input {
+  display: flex;
+  gap: 10px;
+}
+
+.button_input a {
 /* puts text inside button */
+  display: inline-block;
   background-color: var(--color-foreground);
-  color: var(--color-background)
+  color: var(--color-background);
+  text-decoration: none;
   border: 1px solid var(--color-foreground);
   border-radius: 4px;
-  padding: 1rem 2rem;
-  width: 100%;
+  padding: 10px 20px;
+  text-align: center;
 }
 
 
