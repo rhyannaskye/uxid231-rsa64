@@ -184,7 +184,7 @@ figure img {
 }
 
 .to-top:hover {
-  background-color: var(--color-link-hover);
+  background-color: var(--color-foreground);
   color: var(--color-background);
 }
 
