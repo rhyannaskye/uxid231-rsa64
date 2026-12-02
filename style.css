@@ -171,6 +171,29 @@ figure img {
   transform: translateY(-5px);
 }
 
+.to-top {
+  position: fixed;
+  bottom: calc(env(safe-area-inset-bottom) + 1rem);
+  right: calc(env(safe-area-inset-right) + 1rem);
+  z-index: 10;
+  background-color: var(--color-link);
+  color: var(--color-background);
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 7px 14px;
+}
+
+.to-top:hover {
+  background-color: var(--color-link-hover);
+  color: var(--color-background);
+}
+
+.to-top:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  color: var(--color-background);
+}
+
 p.callout {
   font-weight: bold;
   /* Wanted to bold important text in a paragraph */
