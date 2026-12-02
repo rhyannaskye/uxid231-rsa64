@@ -29,6 +29,8 @@
   --line-height-base: 1.5;
   --line-height-heading: 1.2;
   --max-width: 50ch;
+  /* button spacing */
+  --button-padding: 10px 16px
   /* spacing */
   --spacing-base: 1rem;
 }
@@ -42,7 +44,7 @@ body {
   line-height: var(--line-height-base);
   text-wrap: pretty;
   margin: 0;
-  padding: 1rem;
+  padding: var(--spacing-base);
 }
 
 main {
@@ -141,7 +143,7 @@ figure img {
   color: var(--color-background);
   border: 1px solid var(--color-foreground);
   border-radius: 50px;
-  padding: 10px 16px;
+  padding: var(--button-padding);
   text-align: center;
   margin-right: 0.25rem;
   margin-bottom: 0.5rem;
@@ -182,7 +184,7 @@ figure img {
   color: var(--color-background);
   text-decoration: none;
   border-radius: 50px;
-  padding: 10px 16px;
+  padding: var(--button-padding);
 }
 
 .to-top:hover {
@@ -201,17 +203,17 @@ p.callout {
   /* Wanted to bold important text in a paragraph */
 }
 
-#home-title {
-  /* font-family: "Inter"; */
-  font-size: 3rem;
-  color: var(	--color-foreground); 
-}
+/* #home-title {
+   font-family: "Inter"; 
+    font-size: var(--font-size-h1);
+    color: var(	--color-foreground); 
+} */
 
 nav a:hover {
   color: var(--color-link-hover);
 }
 
 nav a:focus-visible {
-  color: var(--color-link-hover);
   outline: 2px solid var(--color-focus-ring);
+  outline-offset: 4px; /* check */
 }
