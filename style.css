@@ -136,7 +136,7 @@ figure img {
 }
 
 .button_input {
-  display: flex;
+  display: inline-block;
   gap: 10px;
 }
 
@@ -152,6 +152,11 @@ figure img {
   text-align: center;
 }
 
+.button_input2 {
+  display: inline-block;
+  gap: 10px;
+}
+
 .button_input2 a {
   display: inline-block;
   background-color: var(--color-foreground);
@@ -162,7 +167,6 @@ figure img {
   padding: 10px 20px;
   text-align: center;
 }
-
 
 .contact-info {
   width: 60px;
