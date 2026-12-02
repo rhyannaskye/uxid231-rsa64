@@ -135,6 +135,11 @@ figure img {
   position: relative;
 }
 
+header nav {
+    display: inline-block;
+    vertical-align: top;
+}
+
 .button_input {
   display: inline-block;
   gap: 10px;
