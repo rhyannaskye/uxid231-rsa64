@@ -48,6 +48,7 @@ body {
   padding: var(--spacing-base);
 }
 
+  /* - Claude 2026-12-1. Prompted the AI to clean up the code of this section. Modified the max-width and margin-inline values.*/
 header,
 main,
 footer {
@@ -133,7 +134,7 @@ figcaption {
 
 .project-card:hover {
   /* make individual projects pop when cursor hovers over */
-  /* Used AI to make this hover effect */
+  /* - Gemini 2026-10-25, for this hover effect. Modified the pixel value myself.*/
   transform: translateY(-5px);
 }
 
@@ -142,7 +143,7 @@ figcaption {
   margin-bottom: var(--spacing-base);
 }
 
-.main_nav a,
+  /* - Claude 2026-12-2, prompted the AI to clean up the code of these buttons. I put the color, border, margins, and border-radius in myself- the AI helped with the rest of the properties which I then edited the values of afterwards.*/ 
 .secondary_nav a {
   display: inline-block;
   text-decoration: none;
@@ -177,10 +178,11 @@ figcaption {
 
 .contact-info:hover {
   /* make individual projects pop when cursor hovers over */
-  /* Used AI to make this hover effect */
+  /* - Gemini 2026-10-25, for this hover effect. Modified the pixel value myself.*/
   transform: translateY(-5px);
 }
 
+  /* - Claude 2026-12-2, prompted the AI to clean up the code, I edited the values myself. */
 .to-top {
   position: fixed;
   bottom: calc(env(safe-area-inset-bottom) + 1rem);
