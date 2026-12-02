@@ -147,7 +147,7 @@ figure img {
 }
 
 .button_input a {
-  background-color: var(--color-background);
+  background-color: var(--color-foreground);
 }
 
 .button_input2 a {
