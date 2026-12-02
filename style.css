@@ -47,7 +47,9 @@ body {
   padding: var(--spacing-base);
 }
 
-main {
+header,
+main,
+footer {
   max-width: var(--max-width);
   margin-inline: auto;
 }
@@ -109,6 +111,11 @@ figure img {
   max-width: 100%;
   height: auto;
   border-radius: 8px
+}
+
+figcaption {
+  margin-top: calc(var(--spacing-base) / 2);
+  margin-bottom: var(--spacing-base);
 }
 
 .project-card {
