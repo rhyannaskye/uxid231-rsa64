@@ -15,6 +15,7 @@
 	--color-background: #fcfcfc;
 	--color-foreground: #2d2e2f;
 	--color-link: #526605;
+  --color-link2: #660F05;
 	--color-link-hover: #073e42;
   --color-focus-ring: #100742;
   /* font size */
@@ -129,12 +130,14 @@ figure img {
 }
 
 .button_input,
-.button_input2 {
+.button_input2
+.button_input3 {
   margin-bottom: var(--spacing-base);
 }
 
 .button_input a,
-.button_input2 a {
+.button_input2 a
+.button_input3 a {
   display: inline-block;
   text-decoration: none;
   color: var(--color-background);
@@ -154,8 +157,13 @@ figure img {
   background-color: var(--color-link);
 }
 
+.button_input3 a {
+  background-color: var(--color-link2);
+}
+
 .button_input a:hover,
-.button_input2 a:hover {
+.button_input2 a:hover
+.button_input3 a:hover {
   background-color: var(--color-link-hover);
 }
 
