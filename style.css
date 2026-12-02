@@ -137,14 +137,14 @@ figure img {
 
 .button_input {
 /* puts text inside button */
-  background-color: var(--color-link:);
+  background-color: var(--color-foreground:);
   color: var(--color-background)
   border: 1px solid var(--color-foreground);
   border-radius: 4px;
   padding: 1rem 2rem;
   width: 100%;
 }
-
+  
 
 
 .contact-info {
