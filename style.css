@@ -127,13 +127,13 @@ figure img {
   transform: translateY(-5px);
 }
 
-.button_input,
-.button_input2 {
+.main_nav,
+.secondary_nav {
   margin-bottom: var(--spacing-base);
 }
 
-.button_input a,
-.button_input2 a {
+.main_nav a,
+.secondary_nav a {
   display: inline-block;
   text-decoration: none;
   color: var(--color-background);
@@ -145,16 +145,16 @@ figure img {
   margin-bottom: 0.5rem;
 }
 
-.button_input a {
+.main_nav a {
   background-color: var(--color-foreground);
 }
 
-.button_input2 a {
+.secondary_nav a {
   background-color: var(--color-link);
 }
 
-.button_input a:hover,
-.button_input2 a:hover {
+.main_nav a:hover,
+.secondary_nav a:hover {
   background-color: var(--color-link-hover);
 }
 
