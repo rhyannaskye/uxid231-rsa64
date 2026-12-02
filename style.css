@@ -202,14 +202,3 @@ a:focus-visible {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: 4px; /* check */
 }
-
-@media (min-width: 768px) {
-  :root {
-    --font-size-h1: 3rem;
-    --font-size-h2: 2.5rem;
-    --max-width: 60ch;
-  }
-  body {
-    padding: 2rem;
-  }
-}
