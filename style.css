@@ -119,7 +119,7 @@ figure img {
   margin-top: var(--spacing-base);
   margin: 1rem auto;
   padding: 1rem 1.5rem;
-  border-radius: 8px;
+  border-radius: 50px;
 }
 
 .project-card:hover {
