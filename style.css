@@ -157,6 +157,7 @@ figure img {
   display: inline-block;
 }
 
+/* Main dropdown button */
 .dropdown-button {
   display: inline-block;
   background-color: var(--color-foreground);
@@ -183,6 +184,15 @@ figure img {
   padding: 10px 15px;
   color: var(--color-foreground);
   text-decoration: none;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: var(--color-foreground);
+  color: var(--color-background);
 }
 
 
