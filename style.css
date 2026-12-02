@@ -128,44 +128,35 @@ figure img {
   transform: translateY(-5px);
 }
 
-.menu_button {
-  /* style buttons */
-  width: 400 px;
-  max-width: 100%;
-  position: relative;
-}
-
 .button_input,
 .button_input2 {
-    display: inline-block;
+  margin-bottom: var(--spacing-base);
 }
 
-.button_input {
-  display: inline-block;
-  gap: 10px;
-}
-
-.button_input a {
-/* puts text inside button */
-  display: inline-block;
-  background-color: var(--color-link);
-  color: var(--color-background);
-  text-decoration: none;
-  border: 1px solid var(--color-foreground);
-  border-radius: 50px;
-  padding: 10px 20px;
-  width: 50%;
-  text-align: center;}
-
+.button_input a,
 .button_input2 a {
   display: inline-block;
-  background-color: var(--color-foreground);
-  color: var(--color-background);
   text-decoration: none;
+  color: var(--color-background);
   border: 1px solid var(--color-foreground);
   border-radius: 50px;
   padding: 10px 20px;
   text-align: center;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.button_input a {
+  background-color: var(--color-link);
+}
+
+.button_input2 a {
+  background-color: var(--color-foreground);
+}
+
+.button_input a:hover,
+.button_input2 a:hover {
+  background-color: var(--color-link-hover);
 }
 
 .contact-info {
