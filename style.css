@@ -120,6 +120,7 @@ figure img {
 figcaption {
   margin-top: calc(var(--spacing-base) / 2);
   margin-bottom: var(--spacing-base);
+  text-wrap: pretty;
 }
 
 .project-card {
